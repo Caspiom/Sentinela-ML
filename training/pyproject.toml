@@ -6,5 +6,8 @@ dependencies = [
     # adicionadas na Fase 1: torch, datasets, safetensors, ...
 ]
 
+[dependency-groups]
+dev = ["ruff>=0.4.0"]
+
 [tool.ruff]
 line-length = 88
