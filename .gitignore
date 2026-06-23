@@ -1,0 +1,22 @@
+# Rust
+target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# UV
+.python-version
+
+# Dataset e pesos — grandes demais pro git
+training/data/
+models/*.safetensors
+models/*.bin
+
+# O metadata.json fica no git (versão, classes, hash)
+!models/metadata.json
+
+# Docker
+docker/*.env

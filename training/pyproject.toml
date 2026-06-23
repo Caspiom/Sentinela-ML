@@ -1,0 +1,10 @@
+[project]
+name = "sentinela-training"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    # adicionadas na Fase 1: torch, datasets, safetensors, ...
+]
+
+[tool.ruff]
+line-length = 88
